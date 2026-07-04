@@ -1,0 +1,12 @@
+app:
+  name: "ai-genai-usecases-code-review-agent"
+review:
+  max_files_per_review: 5
+api:
+  host: "127.0.0.1"
+  port: 8000
+  reload: true
+logging:
+  level: "DEBUG"
+  format: "text"
+  file: "logs/app-dev.log"
