@@ -2,6 +2,19 @@
 
 Automated PR review agent with multi-dimensional LLM analysis (bugs, security, performance, readability), GitHub API integration, confidence scoring, and human escalation.
 
+## Key Learning Objectives
+
+- Understand how to architect a multi-dimensional code analysis system that evaluates diffs for bugs, security vulnerabilities, performance issues, and readability concerns in parallel
+- Learn to integrate large language models (LLMs) into automated review pipelines using the Anthropic SDK with structured prompt engineering for each analysis dimension
+- Build a production-grade GitHub API client that fetches pull request diffs and posts inline review comments at specific file locations
+- Implement confidence scoring mechanisms that assign 0-1 ratings to each finding so low-confidence noise is suppressed and high-confidence issues are surfaced
+- Design a composite quality scoring system (0-10) with severity-based deductions that drives automated approve/reject decisions
+- Apply human escalation patterns where reviews below a configurable quality threshold are flagged for manual inspection instead of auto-merging
+- Develop a FastAPI-based REST service with versioned endpoints, health checks, and async request handling for code review workloads
+- Practice Pydantic schema modeling for structured LLM outputs including findings, severity levels, and review result aggregation
+- Gain experience with Docker containerization and docker-compose orchestration for deploying an AI-powered microservice
+- Write comprehensive test suites using pytest with async support, mocking external APIs, and measuring code coverage for an LLM-integrated application
+
 ## Table of Contents
 1. [Overview](#overview)
 2. [Project Structure](#project-structure)
