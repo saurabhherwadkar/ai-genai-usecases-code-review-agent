@@ -2,7 +2,7 @@
 
 Automated PR review agent with multi-dimensional LLM analysis (bugs, security, performance, readability), GitHub API integration, confidence scoring, and human escalation.
 
-## Key Learning Objectives
+## Objectives
 
 - Understand how to architect a multi-dimensional code analysis system that evaluates diffs for bugs, security vulnerabilities, performance issues, and readability concerns in parallel
 - Learn to integrate large language models (LLMs) into automated review pipelines using the Anthropic SDK with structured prompt engineering for each analysis dimension
